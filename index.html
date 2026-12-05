@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dceaf4">
+  <title>Four Seasons Tree</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="stage" aria-label="Four Seasons Tree visual story">
+      <div class="slides">
+        <img class="season-image is-active" src="assets/spring.webp" alt="Spring tree covered in pink blossoms">
+        <img class="season-image" src="assets/summer.webp" alt="Summer tree with lush green leaves">
+        <img class="season-image" src="assets/autumn.webp" alt="Autumn tree with orange leaves">
+        <img class="season-image" src="assets/winter.webp" alt="Winter tree covered with snow">
+      </div>
+      <div class="shade"></div>
+      <header class="topbar">
+        <a class="brand" href="#spring">FOUR SEASONS TREE</a>
+        <div class="top-right">
+          <span class="counter" id="counter">01 / 04</span>
+          <button class="menu-button" id="menuButton" aria-label="Open season navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </header>
+      <nav class="season-menu" id="seasonMenu" aria-label="Season navigation">
+        <a href="#spring" data-go="0">01 &nbsp; Spring</a>
+        <a href="#summer" data-go="1">02 &nbsp; Summer</a>
+        <a href="#autumn" data-go="2">03 &nbsp; Autumn</a>
+        <a href="#winter" data-go="3">04 &nbsp; Winter</a>
+      </nav>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <div class="scroll-cue">
+        <span class="mouse"><i></i></span>
+        <span>SCROLL TO EXPLORE</span>
+        <span class="chevron">⌄</span>
+      </div>
+    </div>
+
+    <div class="scroll-sections">
+      <section id="spring" aria-label="Spring"></section>
+      <section id="summer" aria-label="Summer"></section>
+      <section id="autumn" aria-label="Autumn"></section>
+      <section id="winter" aria-label="Winter"></section>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
